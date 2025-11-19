@@ -1,0 +1,18 @@
+# Compiled files
+*.dll
+*.pdb
+
+# Logs
+*.log
+
+# Unity folders
+[Bb]in/
+[Oo]bj/
+[Ll]ibrary/
+
+# Visual Studio / Rider files
+.vscode/
+.idea/
+*.user
+*.suo
+*.csproj.user
